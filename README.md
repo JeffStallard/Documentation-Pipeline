@@ -12,7 +12,10 @@ Each project keeps its own production and staging branches, source content, QA c
 | Consumer | Scan paths | QA review log | Additional QA |
 | --- | --- | --- | --- |
 | [Perryville](https://github.com/JeffStallard/Perryville) | `Documentation/`, `help/` | [#18](https://github.com/JeffStallard/Perryville/issues/18) | Topic metadata, local links, images |
-| [Digital Asset Management](https://github.com/JeffStallard/Digital-Asset-Management) | `portfolio-site/src/pages/`, `portfolio-site/blog/` | [#97](https://github.com/JeffStallard/Digital-Asset-Management/issues/97) | Docusaurus build (independent workflow) |
+| [Digital Asset Management](https://github.com/JeffStallard/Digital-Asset-Management) | `Documentation/` | [#97](https://github.com/JeffStallard/Digital-Asset-Management/issues/97) | Explorer build (independent workflow) |
+| [Portfolio](https://github.com/JeffStallard/Portfolio) | `portfolio-site/src/pages/`, `portfolio-site/blog/`, `Documentation/` | [#1](https://github.com/JeffStallard/Portfolio/issues/1) | Docusaurus build (independent workflow) |
+
+The Portfolio repository publishes the professional portfolio and links to independently deployed featured projects. Each project may be updated and deployed without rebuilding the Portfolio website.
 
 ## Reusable workflow inputs
 
